@@ -21,7 +21,7 @@ const period = z.object({
 });
 export const schemas = {
   schools: z.array(z.strictObject({
-    id, name: z.string().min(1), type: z.enum(['gym', 'igs', 'other']), classification: z.string(), alsoIgs: z.boolean().default(false),
+    id, name: z.string().min(1), type: z.enum(['gym', 'igs', 'real', 'haupt', 'other']), classification: z.string(), alsoIgs: z.boolean().default(false),
     ownership: z.enum(['public', 'private']), operation: z.enum(['open', 'planned']),
     address: z.string().nullable(), website: url.nullable(), sourceUrl: url, eventSource: url,
     lastVerifiedAt: date, eventSourceStatus: z.enum(['checked', 'unavailable']), eventCheckedAt: date, notes: z.string().nullable(),

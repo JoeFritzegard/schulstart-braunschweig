@@ -11,7 +11,7 @@ const schools = [...schoolList].sort((a,b) => a.name.localeCompare(b.name, 'de')
 <Layout>
   <section class="intro">
     <h1>Schulstart Braunschweig</h1>
-    <p class="subtitle">Gymnasien und Gesamtschulen – Schuljahr {siteSettings.schoolYear}</p>
+    <p class="subtitle">Weiterführende Schulen – Schuljahr {siteSettings.schoolYear}</p>
     <p>Infoabende, Tage der offenen Tür und Schulanmeldung für Klasse {siteSettings.targetGrade} in Braunschweig.</p>
     <div class="intro-links">
       <a class="action primary" href="#schulen">Schulen finden ↓</a>
@@ -46,7 +46,7 @@ const schools = [...schoolList].sort((a,b) => a.name.localeCompare(b.name, 'de')
         <div><label for="sortierung">Sortieren nach</label><select id="sortierung" name="sortierung"><option value="name">Schulname A–Z</option><option value="termin">Nächstem Termin</option></select></div>
       </div>
       <fieldset class="type-filter"><legend>Schulform</legend>
-        {Object.entries({ alle:'Alle Schulen', gym:'Gymnasien', igs:'IGS', other:'Weitere Schulen' }).map(([value,label]) =>
+        {Object.entries({ alle:'Alle Schulen', gym:'Gymnasien', igs:'IGS', real:'Realschulen', haupt:'Hauptschulen', other:'Weitere Schulen' }).map(([value,label]) =>
           <label><input type="radio" name="typ" value={value} checked={value === 'alle'} /><span>{label}</span></label>
         )}
       </fieldset>

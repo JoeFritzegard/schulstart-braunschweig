@@ -135,3 +135,18 @@ test('all built internal links resolve at the project base', async ({ page, requ
   expect(visited.has('/schulstart-braunschweig/schulen/international-school/')).toBe(true);
   expect(settings.schoolYear).toMatch(/^20\d\d\/\d\d$/);
 });
+
+test('Realschule and Hauptschule filters support direct links and selection', async ({ page }) => {
+  await page.goto('./?typ=real');
+  await expect(page.getByRole('radio', { name: 'Realschulen', exact: true })).toBeChecked();
+  const realCount = schools.filter(school => school.type === 'real').length;
+  await expect(page.locator('#result-count')).toHaveText(realCount + ' Schulen');
+  await expect(page.getByRole('heading', { name: 'Realschule LebenLernen Braunschweig' })).toBeVisible();
+
+  await page.getByRole('radio', { name: 'Hauptschulen', exact: true }).check();
+  await expect(page).toHaveURL(/typ=haupt/);
+  const hauptCount = schools.filter(school => school.type === 'haupt').length;
+  await expect(page.locator('#result-count')).toHaveText(hauptCount + ' Schulen');
+  await expect(page.getByRole('heading', { name: 'Grund- und Hauptschule Rüningen' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Realschule LebenLernen Braunschweig' })).toBeHidden();
+});

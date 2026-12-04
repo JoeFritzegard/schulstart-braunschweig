@@ -215,5 +215,82 @@
     "url": "https://www.braunschweig.de/leben/schule_bildung/bildungslandschaft/dokumente-bildungslandschaft/biberichte-dateien/Bildungsreport2024.pdf",
     "selector": "main",
     "linkedPdf": false
+  },
+  {
+    "id": "pestalozzistrasse",
+    "label": "Grund- und Hauptschule Pestalozzistraße",
+    "url": "https://www.ghspestalozzistrasse.de/aktuelles/termine/",
+    "selector": "main",
+    "linkedPdf": true
+  },
+  {
+    "id": "pestalozzistrasse-aufnahme",
+    "label": "Grund- und Hauptschule Pestalozzistraße · Aufnahme",
+    "url": "https://www.ghspestalozzistrasse.de/kontakt/anmeldungen/",
+    "selector": "main",
+    "linkedPdf": true
+  },
+  {
+    "id": "rueningen",
+    "label": "Grund- und Hauptschule Rüningen",
+    "url": "https://wordpress.nibis.de/ghsrueni/termine/",
+    "selector": "main",
+    "linkedPdf": true
+  },
+  {
+    "id": "sophienstrasse",
+    "label": "Hauptschule Sophienstraße",
+    "url": "https://hs-sophienstrasse.de/",
+    "selector": "#content",
+    "linkedPdf": true
+  },
+  {
+    "id": "nibelungen",
+    "label": "Nibelungen-Realschule",
+    "url": "https://www.nibelungen-realschule.de/",
+    "selector": "#content_main",
+    "linkedPdf": true
+  },
+  {
+    "id": "lebenlernen",
+    "label": "Realschule LebenLernen Braunschweig",
+    "url": "https://www.lebenlernen.com/rs_braunschweig/",
+    "selector": "#main",
+    "linkedPdf": true
+  },
+  {
+    "id": "maschstrasse",
+    "label": "Realschule Maschstraße",
+    "url": "https://subdomain.realschule-maschstrasse.de/",
+    "selector": "#content",
+    "linkedPdf": true
+  },
+  {
+    "id": "maschstrasse-aufnahme",
+    "label": "Realschule Maschstraße · Aufnahme",
+    "url": "https://subdomain.realschule-maschstrasse.de/anmeldung/",
+    "selector": "#content",
+    "linkedPdf": true
+  },
+  {
+    "id": "sidonienstrasse",
+    "label": "Realschule Sidonienstraße",
+    "url": "https://www.rs-sidonien.de/",
+    "selector": "#main-content",
+    "linkedPdf": true
+  },
+  {
+    "id": "georg-eckert-strasse",
+    "label": "Realschule Georg-Eckert-Straße",
+    "url": "https://rs-ge.de/index.html",
+    "selector": "body",
+    "linkedPdf": true
+  },
+  {
+    "id": "john-f-kennedy-platz",
+    "label": "Realschule John-F.-Kennedy-Platz",
+    "url": "https://realschule-jfk.de/organisatorisches",
+    "selector": "#anmeldung",
+    "linkedPdf": true
   }
 ]

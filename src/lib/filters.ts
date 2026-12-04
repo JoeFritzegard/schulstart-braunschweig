@@ -9,6 +9,7 @@ export function initFilters() {
   const count = document.querySelector('#result-count')!;
   const noResults = document.querySelector<HTMLElement>('#no-results')!;
   const today = berlinToday();
+  const schoolTypes = new Set([...form.querySelectorAll<HTMLInputElement>('input[name=typ]')].map(input => input.value));
   const keys = ['suche', 'typ', 'sortierung', 'bestaetigt', 'ohne-anmeldung', 'kommend'];
   const rows = [...body.querySelectorAll<HTMLElement>('[data-school]')].map(row => ({
     row, name: row.dataset.name!, type: row.dataset.type!, next: '',
@@ -21,7 +22,7 @@ export function initFilters() {
     for (const item of form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('input,select')) {
       const value = query.get(item.name);
       if (item instanceof HTMLInputElement && item.type === 'checkbox') item.checked = value === '1';
-      else if (item instanceof HTMLInputElement && item.type === 'radio') item.checked = item.value === (['gym', 'igs', 'other'].includes(value ?? '') ? value : 'alle');
+      else if (item instanceof HTMLInputElement && item.type === 'radio') item.checked = item.value === (schoolTypes.has(value ?? '') ? value : 'alle');
       else if (item instanceof HTMLSelectElement) item.value = value === 'termin' ? 'termin' : 'name';
       else item.value = (value ?? '').slice(0, 100);
     }
