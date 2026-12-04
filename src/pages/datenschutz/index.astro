@@ -8,9 +8,10 @@ const { legal } = siteSettings;
     <h1>Datenschutz</h1>
     {legal.approved ? <>
       <h2>Verantwortliche Stelle</h2>
-      <p class="preserve-lines">{legal.operator}<br />{legal.address}</p>
+      <p class="preserve-lines">{legal.operator}{legal.address && <><br />{legal.address}</>}</p>
       <p><a href={'mailto:' + legal.email}>{legal.email}</a></p>
-      <p class="preserve-lines">{legal.privacyText}</p>
+      <div class="preserve-lines">{legal.privacyText}</div>
+      <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a></p>
     </> : <p>Private Vorschau. Die vollständigen Angaben zur verantwortlichen Stelle und zum Hosting werden vor der Veröffentlichung ergänzt.</p>}
     <h2>Nutzung der Website</h2>
     <p>Die Anwendung verwendet keine eigenen Cookies, Konten, Werbedienste oder Reichweitenmessung. Die Filter werden lokal im Browser angewendet. Ein geteilter Link kann den eingegebenen Suchbegriff und die gewählten Filter enthalten.</p>

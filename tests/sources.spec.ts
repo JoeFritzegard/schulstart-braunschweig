@@ -29,8 +29,6 @@ test('rejects a previous season date and blocks release without legal approval',
   expect(() => validateData(data)).not.toThrow();
   expect(() => validateData({ ...data, events: [{ ...events[0], startDate: '2026-02-09' }] })).toThrow(/outside admissions season/);
   const legal = validateData(data).settings.legal;
-  if (!legal.approved) {
-    expect(() => validateData({ ...data, settings: { ...settings, legal: { ...legal, approved: true, operator: null } } }))
-      .toThrow(/operator and privacy/);
-  }
+  expect(() => validateData({ ...data, settings: { ...settings, legal: { ...legal, approved: true, operator: null } } }))
+    .toThrow(/operator and privacy/);
 });

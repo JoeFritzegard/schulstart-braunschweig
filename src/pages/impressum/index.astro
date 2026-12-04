@@ -8,7 +8,7 @@ const { legal } = siteSettings;
     <h1>Impressum</h1>
     {legal.approved ? <>
       <h2>Anbieter</h2>
-      <p class="preserve-lines">{legal.operator}<br />{legal.address}</p>
+      <p class="preserve-lines">{legal.operator}{legal.address && <><br />{legal.address}</>}</p>
       <p><a href={'mailto:' + legal.email}>{legal.email}</a></p>
       {legal.imprintExtra && <p class="preserve-lines">{legal.imprintExtra}</p>}
     </> : <p>Private Vorschau. Die Angaben zum Anbieter werden vor der Veröffentlichung ergänzt.</p>}

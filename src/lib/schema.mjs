@@ -92,7 +92,7 @@ export function validateData(raw) {
     if (item.status === 'changed' && 'revision' in item && item.revision === 0) throw new Error(`Changed event needs a revision for ${item.id}`);
   }
   const { legal } = data.settings;
-  if (legal.approved && (!legal.operator || !legal.address || !legal.email || !legal.privacyText)) {
+  if (legal.approved && (!legal.operator || !legal.email || !legal.privacyText)) {
     throw new Error('Complete the operator and privacy information before approving publication');
   }
   return data;
