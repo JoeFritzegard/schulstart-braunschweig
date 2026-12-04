@@ -1,0 +1,15 @@
+---
+import Layout from '../../components/Layout.astro';
+import { siteSettings } from '../../lib/data';
+import { germanDate } from '../../lib/calendar';
+import updates from '../../data/updates.json';
+---
+<Layout title="Aktualisierungen">
+  <article class="prose">
+    <h1>Aktualisierungen</h1>
+    {updates.map(update => <section><h2><time datetime={update.date}>{germanDate(update.date)}</time></h2><p>{update.text}</p></section>)}
+    <p>Für viele Schulen stehen Angaben zum Schuljahr {siteSettings.schoolYear} noch aus. Bitte prüfe vor dem Besuch und vor der Schulanmeldung die Angaben der jeweiligen Schule und der Stadt.</p>
+    <a href={siteSettings.municipalEvents}>Terminübersicht der Stadt Braunschweig</a>
+    <br /><a href={siteSettings.municipalEnrollment}>Anmeldeverfahren der Stadt Braunschweig</a>
+  </article>
+</Layout>

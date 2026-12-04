@@ -1,0 +1,219 @@
+[
+  {
+    "id": "stadt-termine",
+    "label": "Stadt Braunschweig · Informationsveranstaltungen",
+    "url": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/weiterfuehrende-schulen.php",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "stadt-anmeldung",
+    "label": "Stadt Braunschweig · Anmeldeverfahren",
+    "url": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/anmeldeverfahren-weiterfuehrende-schule.php",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "gaussschule",
+    "label": "Gaußschule – Gymnasium am Löwenwall",
+    "url": "https://gaussschule-braunschweig.de/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "hvf",
+    "label": "Hoffmann-von-Fallersleben-Schule",
+    "url": "https://www.hvf-bs.net/eingangsstufe/uebergang-von-der-grundschule-zur-hvf",
+    "selector": "#article-head + .hvf_grid .col-4",
+    "linkedPdf": true
+  },
+  {
+    "id": "hvf-aufnahme",
+    "label": "Hoffmann-von-Fallersleben-Schule · Aufnahme",
+    "url": "https://www.hvf-bs.net/eingangsstufe/die-neuen-fuenften-klassen",
+    "selector": "#article-head + .hvf_grid .col-4",
+    "linkedPdf": true
+  },
+  {
+    "id": "kleine-burg",
+    "label": "Gymnasium Kleine Burg",
+    "url": "https://www.kleineburg.de/informationen-fuer-eltern/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "kleine-burg-aufnahme",
+    "label": "Gymnasium Kleine Burg · Aufnahme",
+    "url": "https://www.kleineburg.de/anmeldung-jg-5/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "lessinggymnasium",
+    "label": "Lessinggymnasium Wenden",
+    "url": "https://www.lessinggymnasium.de/",
+    "selector": "main, #main, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "martino-katharineum",
+    "label": "Gymnasium Martino-Katharineum",
+    "url": "https://mk-braunschweig.de/termine/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "martino-katharineum-aufnahme",
+    "label": "Gymnasium Martino-Katharineum · Aufnahme",
+    "url": "https://mk-braunschweig.de/anmeldung/anmeldung-klasse-5/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "neue-oberschule",
+    "label": "Gymnasium Neue Oberschule",
+    "url": "https://www.neue-oberschule.de/anmeldung/anmeldungen-fuer-den-5-jahrgang/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "raabeschule",
+    "label": "Gymnasium Raabeschule",
+    "url": "https://raabeschule.de/raabe-werden/neuanmeldung-klasse-5/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "ricarda-huch",
+    "label": "Gymnasium Ricarda-Huch-Schule",
+    "url": "https://www.rhs-bs.de/termine/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "wilhelm-gymnasium",
+    "label": "Wilhelm-Gymnasium",
+    "url": "https://www.wilhelm-gym.de/unsere-schule/klasse-5/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "cjd-gymnasium",
+    "label": "CJD Christophorusschule Gymnasium",
+    "url": "https://gymnasium-braunschweig.cjd.de/de/termine-und-veranstaltungen",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "cjd-gymnasium-aufnahme",
+    "label": "CJD Christophorusschule Gymnasium · Aufnahme",
+    "url": "https://gymnasium-braunschweig.cjd.de/de/anmeldung",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "igs-franzsches-feld",
+    "label": "IGS Franzsches Feld",
+    "url": "https://igsff.de/neu-an-die-schule/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "igs-heidberg",
+    "label": "IGS Heidberg",
+    "url": "https://www.igs-bs.de/termine/",
+    "selector": "#content_area",
+    "linkedPdf": true
+  },
+  {
+    "id": "igs-querum",
+    "label": "IGS Querum",
+    "url": "https://igsquerum.net/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "sally-perel",
+    "label": "Sally-Perel-Gesamtschule",
+    "url": "https://sallyperelgesamtschule.de/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "sally-perel-aufnahme",
+    "label": "Sally-Perel-Gesamtschule · Aufnahme",
+    "url": "https://sallyperelgesamtschule.de/anmeldungen/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "wilhelm-bracke",
+    "label": "Wilhelm-Bracke-Gesamtschule",
+    "url": "https://bracke.eu/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "wilhelm-bracke-aufnahme",
+    "label": "Wilhelm-Bracke-Gesamtschule · Aufnahme",
+    "url": "https://bracke.eu/sek1-anmeldung-und-formulare/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "igs-wendenring",
+    "label": "IGS am Wendenring",
+    "url": "https://www.braunschweig.de/leben/stadtplanung_bauen/hochbauprojekte-stadt/index.php",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "waldorfschule",
+    "label": "Freie Waldorfschule Braunschweig",
+    "url": "https://www.waldorfschule-bs.de/aktuelles/termine.html",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "waldorfschule-aufnahme",
+    "label": "Freie Waldorfschule Braunschweig · Aufnahme",
+    "url": "https://www.waldorfschule-bs.de/quereinstieg.html",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": false
+  },
+  {
+    "id": "international-school",
+    "label": "CJD International School Braunschweig-Wolfsburg",
+    "url": "https://international-school.cjd.de/en/admissions",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "2027-mk-info",
+    "label": "Informationsabend · martino-katharineum",
+    "url": "https://mk-braunschweig.de/event/infoabend-fuer-schuelerinnen-und-eltern-der-4-klassen/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": false
+  },
+  {
+    "id": "2027-mk-tuer",
+    "label": "Tag der offenen Tür · martino-katharineum",
+    "url": "https://mk-braunschweig.de/event/tag-der-offenen-tuer-3/",
+    "selector": "main, #main, #content, #cc-matrix, article",
+    "linkedPdf": false
+  },
+  {
+    "id": "stadt-lessing",
+    "label": "Stadt Braunschweig · Lessinggymnasium",
+    "url": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/schulen/schulen/lessinggymnasium.php",
+    "selector": "main",
+    "linkedPdf": false
+  },
+  {
+    "id": "stadt-bildungsreport",
+    "label": "Stadt Braunschweig · Bildungsreport und IGS Wendenring",
+    "url": "https://www.braunschweig.de/leben/schule_bildung/bildungslandschaft/dokumente-bildungslandschaft/biberichte-dateien/Bildungsreport2024.pdf",
+    "selector": "main",
+    "linkedPdf": false
+  }
+]

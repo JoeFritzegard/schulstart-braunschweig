@@ -1,0 +1,13 @@
+---
+const { title } = Astro.props;
+---
+<div class="share" data-share-group data-title={title} hidden>
+  <button type="button" class="action" data-native hidden>Teilen</button>
+  <a class="action" data-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <button type="button" class="action" data-copy>Link kopieren</button>
+  <span role="status" data-share-status></span>
+</div>
+<script>
+  import { initSharing } from '../lib/sharing';
+  initSharing();
+</script>

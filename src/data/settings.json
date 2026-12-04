@@ -1,0 +1,16 @@
+{
+  "schoolYear": "2027/28",
+  "targetGrade": 5,
+  "municipalEvents": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/weiterfuehrende-schulen.php",
+  "municipalEnrollment": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/anmeldeverfahren-weiterfuehrende-schule.php",
+  "directory": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/uebersicht_schulen.php",
+  "lastVerifiedAt": "2026-12-04",
+  "legal": {
+    "operator": null,
+    "address": null,
+    "email": null,
+    "imprintExtra": null,
+    "privacyText": null,
+    "approved": false
+  }
+}

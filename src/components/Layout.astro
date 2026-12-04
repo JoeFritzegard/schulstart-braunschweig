@@ -1,0 +1,49 @@
+---
+import { base, siteSettings } from '../lib/data';
+import './site.css';
+const { title, description = 'Infoabende, Tage der offenen Tür und Schulanmeldung für Klasse 5 in Braunschweig.' } = Astro.props;
+const pageTitle = title ? title + ' | Schulstart Braunschweig' : 'Schulstart Braunschweig';
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
+---
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{pageTitle}</title>
+  <meta name="description" content={description} />
+  {!siteSettings.legal.approved && <meta name="robots" content="noindex, nofollow" />}
+  {canonical && <link rel="canonical" href={canonical} />}
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={description} />
+  {canonical && <meta property="og:url" content={canonical} />}
+  {Astro.site && <meta property="og:image" content={new URL(base + 'vorschau.png', Astro.site).href} />}
+  <link rel="icon" href={base + 'favicon.svg'} type="image/svg+xml" />
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <a class="brand" href={base}><span aria-hidden="true">▦</span> Schulstart <strong>Braunschweig</strong></a>
+      <nav aria-label="Hauptnavigation">
+        <a href={base + '#schulen'}>Schulen</a>
+        <a href={base + 'kalender/'} aria-current={Astro.url.pathname === base + 'kalender/' ? 'page' : undefined}>Kalender</a>
+      </nav>
+    </div>
+  </header>
+  <main id="inhalt" class="wrap" tabindex="-1"><slot /></main>
+  <footer>
+    <div class="wrap">
+      <strong>Schulstart Braunschweig</strong>
+      <p>Dies ist ein unabhängiges Informationsangebot und keine offizielle Website der Stadt Braunschweig. Alle Angaben ohne Gewähr. Maßgeblich sind die Informationen der jeweiligen Schulen und der Stadt Braunschweig.</p>
+      <nav aria-label="Rechtliche Informationen">
+        <a href={base + 'impressum/'}>Impressum</a>
+        <a href={base + 'datenschutz/'}>Datenschutz</a>
+        <a href={base + 'aktualisierungen/'}>Aktualisierungen</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,24 @@
+---
+import Layout from '../../components/Layout.astro';
+import Share from '../../components/Share.astro';
+import SchoolDetails from '../../components/SchoolDetails.astro';
+import { base, schoolList, type School } from '../../lib/data';
+export const getStaticPaths = () => schoolList.map(school => ({ params: { school: school.id }, props: { school } }));
+const { school } = Astro.props as { school: School };
+---
+<Layout title={school.name} description={'Veranstaltungen und Hinweise zur Schulanmeldung für Klasse 5 · ' + school.name}>
+  <div class="page-intro">
+    <a href={base + '#schulen'}>← Alle Schulen</a>
+    <h1>{school.name}</h1>
+    <div class="tags"><span class="tag">{school.classification}</span><span class="tag">{school.ownership === 'public' ? 'Öffentlich' : 'Privat'}</span>
+      {school.operation === 'planned' && <span class="tag">Geplant</span>}
+    </div>
+    {school.address && <p>{school.address}</p>}
+    {school.notes && <p>{school.notes}</p>}
+    <Share title={school.name + ' · Schulstart Braunschweig'} />
+  </div>
+  <section class="detail-block">
+    <h2>Termine und Aufnahme</h2>
+    <SchoolDetails school={school} all />
+  </section>
+</Layout>

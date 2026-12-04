@@ -1,0 +1,30 @@
+{
+  "name": "schulstart-braunschweig",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "dev": "astro dev",
+    "preview": "astro preview",
+    "build": "npm run validate && astro build",
+    "validate": "node scripts/validate.mjs",
+    "check": "astro check && tsc --noEmit",
+    "sources": "node --use-env-proxy scripts/sources.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "astro": "^7.4.14",
+    "cheerio": "^1.2.0",
+    "robots-parser": "^3.1.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "private": true
+}

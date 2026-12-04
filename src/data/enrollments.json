@@ -1,0 +1,83 @@
+[
+  {
+    "id": "2027-ff-anmeldung",
+    "schoolId": "igs-franzsches-feld",
+    "schoolYear": "2027/28",
+    "targetGrade": 5,
+    "startDate": "2027-05-03",
+    "endDate": "2027-05-05",
+    "status": "confirmed",
+    "sourceUrl": "https://igsff.de/neu-an-die-schule/",
+    "lastVerifiedAt": "2026-12-04",
+    "notes": null,
+    "hours": [
+      {
+        "startDate": "2027-05-03",
+        "endDate": "2027-05-04",
+        "startTime": "08:00",
+        "endTime": "17:00"
+      },
+      {
+        "startDate": "2027-05-05",
+        "endDate": null,
+        "startTime": "08:00",
+        "endTime": "13:00"
+      }
+    ],
+    "instructions": "Die Schule stellt den Aufnahmeantrag für Jahrgang 5 und Hinweise zur Anmeldung bereit."
+  },
+  {
+    "id": "2027-kb-anmeldung",
+    "schoolId": "kleine-burg",
+    "schoolYear": "2027/28",
+    "targetGrade": 5,
+    "startDate": "2027-05-24",
+    "endDate": "2027-05-25",
+    "status": "confirmed",
+    "sourceUrl": "https://www.kleineburg.de/informationen-fuer-eltern/",
+    "lastVerifiedAt": "2026-12-04",
+    "notes": null,
+    "hours": [
+      {
+        "startDate": "2027-05-24",
+        "endDate": null,
+        "startTime": "07:30",
+        "endTime": "18:00"
+      },
+      {
+        "startDate": "2027-05-25",
+        "endDate": null,
+        "startTime": "07:30",
+        "endTime": "16:00"
+      }
+    ],
+    "instructions": "Anmeldeformular ausfüllen und die von der Schule genannten Unterlagen im Sekretariat vorlegen."
+  },
+  {
+    "id": "2027-no-anmeldung",
+    "schoolId": "neue-oberschule",
+    "schoolYear": "2027/28",
+    "targetGrade": 5,
+    "startDate": "2027-05-24",
+    "endDate": "2027-05-25",
+    "status": "confirmed",
+    "sourceUrl": "https://www.neue-oberschule.de/anmeldung/anmeldungen-fuer-den-5-jahrgang/",
+    "lastVerifiedAt": "2026-12-04",
+    "notes": null,
+    "hours": [
+      {
+        "startDate": "2027-05-24",
+        "endDate": null,
+        "startTime": "07:30",
+        "endTime": "18:00"
+      },
+      {
+        "startDate": "2027-05-25",
+        "endDate": null,
+        "startTime": "07:30",
+        "endTime": "16:00"
+      }
+    ],
+    "instructions": "Digitales Anmeldeformular ab dem 6. Mai ausfüllen und anschließend zu den genannten Zeiten mit den erforderlichen Unterlagen zur Schule kommen."
+  }
+]

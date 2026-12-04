@@ -1,0 +1,84 @@
+---
+import Layout from '../components/Layout.astro';
+import Share from '../components/Share.astro';
+import SchoolDetails from '../components/SchoolDetails.astro';
+import { base, schoolList, seasonEvents, siteSettings } from '../lib/data';
+import { byDate, confirmed, germanDate, upcoming } from '../lib/calendar';
+const upcomingEvents = seasonEvents.filter(event => upcoming(event) && confirmed(event)).sort(byDate);
+const soon = upcomingEvents.slice(0, 3);
+const schools = [...schoolList].sort((a,b) => a.name.localeCompare(b.name, 'de'));
+---
+<Layout>
+  <section class="intro">
+    <h1>Schulstart Braunschweig</h1>
+    <p class="subtitle">Gymnasien und Gesamtschulen – Schuljahr {siteSettings.schoolYear}</p>
+    <p>Infoabende, Tage der offenen Tür und Schulanmeldung für Klasse {siteSettings.targetGrade} in Braunschweig.</p>
+    <div class="intro-links">
+      <a class="action primary" href="#schulen">Schulen finden ↓</a>
+      <a class="city-link" href={siteSettings.municipalEvents}>Terminübersicht der Stadt</a>
+    </div>
+    <dl class="stats">
+      <div><dt>Schulen im Überblick</dt><dd>{schools.length}</dd></div>
+      <div><dt>Bestätigte kommende Termine</dt><dd>{upcomingEvents.length}</dd></div>
+      <div><dt>Zuletzt geprüft</dt><dd><time datetime={siteSettings.lastVerifiedAt}>{germanDate(siteSettings.lastVerifiedAt)}</time></dd></div>
+    </dl>
+  </section>
+  <section aria-labelledby="demnaechst">
+    <div class="section-head"><h2 id="demnaechst">Nächste Termine</h2><a href={base + 'kalender/'}>Zum Kalender →</a></div>
+    {soon.length ? <ul class="next-events">{soon.map(event => {
+      const school = schools.find(item => item.id === event.schoolId)!;
+      return <li>
+        <time datetime={event.startDate}>
+          <strong>{germanDate(event.startDate, { day: '2-digit' })}</strong>
+          <span>{germanDate(event.startDate, { month: 'short' })}</span>
+        </time>
+        <div><strong>{event.title}</strong><a href={base + 'schulen/' + school.id + '/'}>{school.name}</a>
+          <span>{event.startTime ? event.startTime + (event.endTime ? '–' + event.endTime : '') + ' Uhr' : 'Uhrzeit noch nicht bekannt'}</span>
+        </div>
+      </li>;
+    })}</ul> : <p>Aktuell stehen keine bestätigten Termine bevor.</p>}
+  </section>
+  <section id="schulen" aria-labelledby="schulen-titel">
+    <div class="section-head"><h2 id="schulen-titel">Schulen im Überblick</h2></div>
+    <form class="filters" id="filter" hidden>
+      <div class="filter-top">
+        <div class="search"><label for="suche">Schule suchen</label><input id="suche" name="suche" type="search" placeholder="z. B. IGS Querum" maxlength="100" /></div>
+        <div><label for="sortierung">Sortieren nach</label><select id="sortierung" name="sortierung"><option value="name">Schulname A–Z</option><option value="termin">Nächstem Termin</option></select></div>
+      </div>
+      <fieldset class="type-filter"><legend>Schulform</legend>
+        {Object.entries({ alle:'Alle Schulen', gym:'Gymnasien', igs:'IGS', other:'Weitere Schulen' }).map(([value,label]) =>
+          <label><input type="radio" name="typ" value={value} checked={value === 'alle'} /><span>{label}</span></label>
+        )}
+      </fieldset>
+      <fieldset class="checks"><legend>Veranstaltungen</legend>
+        <label><input name="bestaetigt" type="checkbox" /> Nur bestätigte Termine</label>
+        <label><input name="ohne-anmeldung" type="checkbox" /> Termine ohne Voranmeldung</label>
+        <label><input name="kommend" type="checkbox" /> Kommende Veranstaltungen</label>
+      </fieldset>
+      <button class="action" type="reset">Filter zurücksetzen</button>
+    </form>
+    <div class="section-head results"><p role="status" id="result-count">{schools.length} Schulen</p><Share title="Schulstart Braunschweig" /></div>
+    <p id="no-results" hidden>Keine Schulen für diese Auswahl gefunden.</p>
+    <table class="schools" aria-label="Schulen, Veranstaltungen und Schulanmeldung" role="table">
+      <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Schule</th><th scope="col" role="columnheader">Veranstaltungen</th><th scope="col" role="columnheader">Schulanmeldung und Quellen</th></tr></thead>
+      <tbody role="rowgroup" id="school-rows">
+        {schools.map(school => <tr role="row" data-school data-type={school.alsoIgs ? school.type + ' igs' : school.type} data-name={school.name} id={school.id}>
+          <td role="cell">
+            <h3><a href={base + 'schulen/' + school.id + '/'}>{school.name}</a></h3>
+            <div class="tags"><span class="tag">{school.classification}</span><span class="tag">{school.ownership === 'public' ? 'Öffentlich' : 'Privat'}</span>
+              {school.operation === 'planned' && <span class="tag">Geplant</span>}
+            </div>
+            {school.address && <p>{school.address}</p>}
+            {school.notes && <p>{school.notes}</p>}
+          </td>
+          <td role="cell"><SchoolDetails school={school} all part="events" /></td>
+          <td role="cell" class="school-contacts"><SchoolDetails school={school} all part="contacts" /></td>
+        </tr>)}
+      </tbody>
+    </table>
+  </section>
+</Layout>
+<script>
+  import { initFilters } from '../lib/filters';
+  initFilters();
+</script>

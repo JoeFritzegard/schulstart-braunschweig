@@ -1,0 +1,71 @@
+name: Quellen prüfen
+on:
+  schedule:
+    - cron: '21 6 * 1-6,9-12 *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+  issues: write
+concurrency:
+  group: schulstart-source-monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GITHUB_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Restore last source snapshots
+        id: state
+        uses: actions/cache/restore@v4
+        with:
+          path: .source-check/state.json
+          key: source-state-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: source-state-v2-
+      - run: npm run sources
+      - uses: actions/upload-artifact@v6
+        with:
+          name: source-report
+          path: |
+            .source-check/report.md
+            .source-check/results.json
+          retention-days: 30
+      - name: Open or update review issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test -s .source-check/issue.md || exit 0
+          title="Offizielle Schulquellen prüfen"
+          existing="$(gh issue list --state all --search "\"$title\" in:title" --json number,title,body,state --limit 50)"
+          marker="$(tail -n 1 .source-check/issue.md)"
+          if jq -e --arg title "$title" --arg marker "$marker" 'any(.[]; .title == $title and (.body | contains($marker)))' <<< "$existing" >/dev/null; then
+            exit 0
+          fi
+          issue="$(jq -r --arg title "$title" '[.[] | select(.title == $title and .state == "OPEN")][0].number // empty' <<< "$existing")"
+          if [[ -n "$issue" ]]; then
+            {
+              cat .source-check/issue.md
+              printf '\n\n---\n\n'
+              jq -r --argjson number "$issue" '.[] | select(.number == $number) | .body' <<< "$existing" | head -c 42000 || true
+            } > .source-check/issue-with-history.md
+            gh issue edit "$issue" --body-file .source-check/issue-with-history.md
+          else
+            gh issue create --title "$title" --body-file .source-check/issue.md
+          fi
+      - name: Save updated source snapshots
+        uses: actions/cache/save@v4
+        with:
+          key: source-state-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .source-check/state.json

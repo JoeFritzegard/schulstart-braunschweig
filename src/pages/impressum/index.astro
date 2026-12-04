@@ -1,0 +1,18 @@
+---
+import Layout from '../../components/Layout.astro';
+import { siteSettings } from '../../lib/data';
+const { legal } = siteSettings;
+---
+<Layout title="Impressum">
+  <article class="prose">
+    <h1>Impressum</h1>
+    {legal.approved ? <>
+      <h2>Anbieter</h2>
+      <p class="preserve-lines">{legal.operator}<br />{legal.address}</p>
+      <p><a href={'mailto:' + legal.email}>{legal.email}</a></p>
+      {legal.imprintExtra && <p class="preserve-lines">{legal.imprintExtra}</p>}
+    </> : <p>Private Vorschau. Die Angaben zum Anbieter werden vor der Veröffentlichung ergänzt.</p>}
+    <h2>Zum Angebot</h2>
+    <p>Dies ist ein unabhängiges Informationsangebot und keine offizielle Website der Stadt Braunschweig. Alle Angaben ohne Gewähr. Maßgeblich sind die Informationen der jeweiligen Schulen und der Stadt Braunschweig.</p>
+  </article>
+</Layout>

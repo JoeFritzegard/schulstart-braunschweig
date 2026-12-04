@@ -1,0 +1,36 @@
+---
+import { enrollmentPeriods, seasonEvents, type School } from '../lib/data';
+import { dateRange, germanDate, statusLabel, byDate, upcoming } from '../lib/calendar';
+import Event from './Event.astro';
+const { school, all = false, part = 'all' } = Astro.props as { school: School; all?: boolean; part?: string };
+const events = seasonEvents.filter(event => event.schoolId === school.id && (all || upcoming(event) || event.status === 'cancelled')).sort(byDate);
+const enrollment = enrollmentPeriods.filter(period => period.schoolId === school.id);
+---
+{part !== 'contacts' && <div class="school-events">
+  {events.length > 0 && <ul class="event-list">{events.map(event => <Event event={event} />)}</ul>}
+  <p data-no-school-events hidden={events.length > 0}>{school.eventSourceStatus === 'unavailable' ? 'Quelle derzeit nicht erreichbar' : 'Noch kein Termin gefunden'}</p>
+  {school.eventSourceStatus === 'unavailable' && events.length > 0 && <p>Quelle derzeit nicht erreichbar</p>}
+  <a href={school.eventSource}>Quelle für Veranstaltungen</a>
+</div>}
+{part !== 'events' && <>
+<div class="enrollment">
+  <strong>Schulanmeldung</strong>
+  {enrollment.length ? enrollment.map(period => <div class="period">
+    <div>{dateRange(period.startDate, period.endDate)}</div>
+    <span class="tag">{statusLabel[period.status]}</span>
+    {period.hours.length > 0 && <ul>{period.hours.map(slot => <li>{dateRange(slot.startDate, slot.endDate)}{slot.startTime && <> · {slot.startTime}{slot.endTime && <>–{slot.endTime}</>} Uhr</>}</li>)}</ul>}
+    <p>{period.instructions}</p>
+    {period.notes && <p>{period.notes}</p>}
+    <a href={period.sourceUrl}>Quelle zur Schulanmeldung</a>
+    <small>Geprüft am {germanDate(period.lastVerifiedAt)}</small>
+  </div>) : <p>Zeitraum noch nicht verifiziert.</p>}
+  {!enrollment.length && <p>{school.enrollmentInstructions}</p>}
+  <a href={school.enrollmentUrl}>Hinweise zur Aufnahme</a>
+</div>
+<div class="school-source">
+  {school.website && <a href={school.website}>Schulwebsite</a>}
+  <a href={school.sourceUrl}>{school.operation === 'planned' ? 'Planungsstand der Stadt' : 'Schulprofil der Stadt'}</a>
+  <small>Schulprofil geprüft am {germanDate(school.lastVerifiedAt)}</small>
+  <small>Terminquelle {school.eventSourceStatus === 'checked' ? 'geprüft' : 'zuletzt aufgerufen'} am {germanDate(school.eventCheckedAt)}</small>
+</div>
+</>}

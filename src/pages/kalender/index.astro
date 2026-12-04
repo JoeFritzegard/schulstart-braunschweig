@@ -1,0 +1,29 @@
+---
+import Layout from '../../components/Layout.astro';
+import Event from '../../components/Event.astro';
+import Share from '../../components/Share.astro';
+import { base, schoolList, seasonEvents, siteSettings } from '../../lib/data';
+import { upcoming, byDate, overlaps, germanDate } from '../../lib/calendar';
+const events = seasonEvents.filter(event => upcoming(event)).sort(byDate);
+const schools = new Map(schoolList.map(school => [school.id, school.name]));
+const conflicts = overlaps(events);
+const months = Map.groupBy(events, event => event.startDate.substring(0,7));
+---
+<Layout title="Kalender">
+  <div class="page-intro">
+    <a href={base}>← Schulübersicht</a>
+    <h1>Terminkalender</h1>
+    <p>Veranstaltungen für den Schulwechsel in Klasse {siteSettings.targetGrade} · Schuljahr {siteSettings.schoolYear}</p>
+    <a class="action primary" href={base + 'alle-termine.ics'} download>Alle bestätigten Termine als ICS</a>
+    <Share title="Terminkalender · Schulstart Braunschweig" />
+  </div>
+  {!events.length && <p>Aktuell stehen keine Veranstaltungen bevor.</p>}
+  {conflicts.size > 0 && <p class="notice">Einige Veranstaltungen finden gleichzeitig statt. Hinweise stehen bei den betroffenen Terminen, soweit Beginn und Ende bekannt sind.</p>}
+  {[...months].map(([month, entries]) => <section class="calendar-month">
+    <h2>{germanDate(month + '-01', { month: 'long', year: 'numeric' })}</h2>
+    <ul class="calendar-list">{entries.map(event => <li class="calendar-card">
+      <h3><a href={base + 'schulen/' + event.schoolId + '/'}>{schools.get(event.schoolId)}</a></h3>
+      <ul class="event-list"><Event event={event} conflicts={[...(conflicts.get(event.id) ?? [])].map(id => schools.get(id)!)} /></ul>
+    </li>)}</ul>
+  </section>)}
+</Layout>

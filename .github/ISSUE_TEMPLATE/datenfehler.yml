@@ -1,0 +1,23 @@
+name: Falsche oder fehlende Angaben
+description: Eine Korrektur mit offizieller Quelle melden
+title: "[Daten] "
+body:
+  - type: input
+    id: school
+    attributes:
+      label: Schule
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Was soll korrigiert werden?
+      description: Bitte keine personenbezogenen Daten angeben. Meldungen in einem öffentlichen Repository sind öffentlich sichtbar.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link zur offiziellen Quelle
+    validations:
+      required: true

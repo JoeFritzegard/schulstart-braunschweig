@@ -1,0 +1,20 @@
+---
+import Layout from '../../components/Layout.astro';
+import { siteSettings } from '../../lib/data';
+const { legal } = siteSettings;
+---
+<Layout title="Datenschutz">
+  <article class="prose">
+    <h1>Datenschutz</h1>
+    {legal.approved ? <>
+      <h2>Verantwortliche Stelle</h2>
+      <p class="preserve-lines">{legal.operator}<br />{legal.address}</p>
+      <p><a href={'mailto:' + legal.email}>{legal.email}</a></p>
+      <p class="preserve-lines">{legal.privacyText}</p>
+    </> : <p>Private Vorschau. Die vollständigen Angaben zur verantwortlichen Stelle und zum Hosting werden vor der Veröffentlichung ergänzt.</p>}
+    <h2>Nutzung der Website</h2>
+    <p>Die Anwendung verwendet keine eigenen Cookies, Konten, Werbedienste oder Reichweitenmessung. Die Filter werden lokal im Browser angewendet. Ein geteilter Link kann den eingegebenen Suchbegriff und die gewählten Filter enthalten.</p>
+    <h2>Externe Links und Teilen</h2>
+    <p>Schulwebsites, Anmeldeangebote und WhatsApp öffnen sich erst nach Auswahl eines Links. Für die Verarbeitung durch diese Dienste gelten deren eigene Datenschutzhinweise. Beim Teilen über das Gerät wird der Link an die ausgewählte App übergeben.</p>
+  </article>
+</Layout>

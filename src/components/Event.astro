@@ -1,0 +1,32 @@
+---
+import { base, type SchoolEvent } from '../lib/data';
+import { dateRange, statusLabel } from '../lib/calendar';
+const { event, conflicts = [] } = Astro.props as {
+  event: SchoolEvent; conflicts?: string[];
+};
+---
+<li class="event" data-event data-status={event.status} data-registration={String(event.registrationRequired)}
+    data-start={event.startDate + 'T' + (event.startTime ?? '99:99')} data-end={event.endDate ?? event.startDate}>
+  <strong>{event.title}</strong>
+  <div class="event-date"><time datetime={event.startDate}>{dateRange(event.startDate, event.endDate)}</time>
+    {event.startTime && <> · {event.startTime}{event.endTime && <>–{event.endTime}</>} Uhr</>}
+  </div>
+  <div class="tags">
+    <span class:list={['tag', { good: ['confirmed', 'changed'].includes(event.status) }]}>{statusLabel[event.status]}</span>
+    {!event.startTime && <span class="tag">Uhrzeit noch nicht bekannt</span>}
+  </div>
+  {event.location && <div>{event.location}</div>}
+  {event.registrationRequired === null && <div>Voranmeldung nicht angegeben</div>}
+  {event.registrationRequired === false && <div>Keine Voranmeldung erforderlich</div>}
+  {event.registrationRequired === true && <div>Voranmeldung erforderlich
+    {event.registrationDeadline && <> bis {dateRange(event.registrationDeadline, null)}</>}
+    {event.registrationUrl && <> · <a href={event.registrationUrl}>Zum Termin anmelden</a></>}
+  </div>}
+  {event.notes && <div>{event.notes}</div>}
+  {conflicts.length > 0 && <p class="notice">Zeitliche Überschneidung mit {conflicts.join(', ')}.</p>}
+  <div class="inline-links">
+    <a href={event.sourceUrl}>Terminquelle</a>
+    {event.status !== 'cancelled' && <a href={base + event.id + '.ics'} download>ICS für diesen Termin</a>}
+  </div>
+  <small>Geprüft am {dateRange(event.lastVerifiedAt, null)}</small>
+</li>
