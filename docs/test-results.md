@@ -1,4 +1,18 @@
-# Verification on 4 December 2026
+# Verification on 12 December 2026
+
+| Check | Result |
+| --- | --- |
+| Locked dependency installation | Passed on Node.js 24.22.3 |
+| JSON validation and release validation | Passed: 27 schools, 15 event slots, 3 enrollment periods |
+| Astro and TypeScript | Passed: zero errors, warnings or hints |
+| Static production build | Passed: 32 HTML pages and 16 ICS files |
+| Existing Playwright suite | All 22 tests passed across desktop Chromium and Pixel 7 emulation, including filters, calendars, sharing, internal links, responsive layout and automated accessibility checks |
+| Source monitor | 37 successful checks, 16 failures; details and review scope in research.md |
+| Live website | Existing GitHub Pages homepage returned HTTP 200; latest listed deployment and monitoring workflows succeeded |
+
+The checks above were completed locally before publication. The source monitor's first local run establishes a baseline, so zero reported differences does not mean sources have not changed since 4 December. Twelve PDF checks could not run because this Windows environment lacks `pdftotext`; existing confirmed data was preserved. The dates edited in this update were checked against official HTML sources.
+
+## Earlier verification on 4 December 2026
 
 | Check | Result |
 | --- | --- |
