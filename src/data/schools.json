@@ -48,7 +48,7 @@
     "eventSource": "https://www.kleineburg.de/informationen-fuer-eltern/",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-04",
+    "eventCheckedAt": "2026-12-12",
     "notes": null,
     "enrollmentUrl": "https://www.kleineburg.de/anmeldung-jg-5/",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
@@ -84,7 +84,7 @@
     "eventSource": "https://mk-braunschweig.de/termine/",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-04",
+    "eventCheckedAt": "2026-12-12",
     "notes": null,
     "enrollmentUrl": "https://mk-braunschweig.de/anmeldung/anmeldung-klasse-5/",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
@@ -99,10 +99,10 @@
     "address": "Beethovenstraße 57, 38106, Braunschweig",
     "website": "https://www.neue-oberschule.de/",
     "sourceUrl": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/schulen/schulen/gymnasium-neue-oberschule.php",
-    "eventSource": "https://www.neue-oberschule.de/anmeldung/anmeldungen-fuer-den-5-jahrgang/",
+    "eventSource": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/weiterfuehrende-schulen.php",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-04",
+    "eventCheckedAt": "2026-12-12",
     "notes": null,
     "enrollmentUrl": "https://www.neue-oberschule.de/anmeldung/anmeldungen-fuer-den-5-jahrgang/",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
@@ -156,7 +156,7 @@
     "eventSource": "https://www.wilhelm-gym.de/unsere-schule/klasse-5/",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-04",
+    "eventCheckedAt": "2026-12-12",
     "notes": null,
     "enrollmentUrl": "https://www.wilhelm-gym.de/unsere-schule/klasse-5/",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
@@ -174,7 +174,7 @@
     "eventSource": "https://gymnasium-braunschweig.cjd.de/de/termine-und-veranstaltungen",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-04",
+    "eventCheckedAt": "2026-12-12",
     "notes": null,
     "enrollmentUrl": "https://gymnasium-braunschweig.cjd.de/de/anmeldung",
     "enrollmentInstructions": "Aufnahmebedingungen direkt bei der Schule erfragen."
@@ -192,7 +192,7 @@
     "eventSource": "https://igsff.de/neu-an-die-schule/",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-04",
+    "eventCheckedAt": "2026-12-12",
     "notes": null,
     "enrollmentUrl": "https://igsff.de/neu-an-die-schule/",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
@@ -210,7 +210,7 @@
     "eventSource": "https://www.igs-bs.de/termine/",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-04",
+    "eventCheckedAt": "2026-12-12",
     "notes": null,
     "enrollmentUrl": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/anmeldeverfahren-weiterfuehrende-schule.php",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
