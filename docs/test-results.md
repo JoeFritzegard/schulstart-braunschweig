@@ -1,4 +1,18 @@
-# Verification on 12 December 2026
+# Verification on 27 December 2026
+
+| Check | Result |
+| --- | --- |
+| Locked dependency installation | Passed on Node.js 24 |
+| JSON validation and release validation | Passed: 28 schools, 17 event slots, 4 enrollment periods |
+| Astro and TypeScript | Passed with zero errors, warnings or hints |
+| Static production build | Passed: 33 HTML pages and 18 ICS files |
+| Existing Playwright suite | 22 tests passed across desktop Chromium and Pixel 7 emulation, including the new CJD Oberschule in the other-schools filter |
+| Source monitoring | Full existing-source run: 37 successful checks, 16 failures, nine changed sources reviewed. Targeted new-source run: all three HTML sources succeeded; two linked Lessing PDF conversions failed because pdftotext is unavailable |
+| Calendar output | All 17 confirmed event slots included; stable existing UIDs and incremented revisions; new events retain unknown end times |
+
+School dates and enrollment details edited in this update were verified from official HTML pages. The new private planned school's source link is labelled as the provider's planning information. No unverified enrollment period was inferred for the CJD Oberschule, and the general municipal deadlines remain unknown. The source-monitor limitations are documented in research.md.
+
+## Earlier verification on 12 December 2026
 
 | Check | Result |
 | --- | --- |

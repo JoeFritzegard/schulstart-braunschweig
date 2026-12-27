@@ -29,7 +29,9 @@ const enrollment = enrollmentPeriods.filter(period => period.schoolId === school
 </div>
 <div class="school-source">
   {school.website && <a href={school.website}>Schulwebsite</a>}
-  <a href={school.sourceUrl}>{school.operation === 'planned' ? 'Planungsstand der Stadt' : 'Schulprofil der Stadt'}</a>
+  <a href={school.sourceUrl}>{new URL(school.sourceUrl).hostname === 'www.braunschweig.de'
+    ? (school.operation === 'planned' ? 'Planungsstand der Stadt' : 'Schulprofil der Stadt')
+    : (school.operation === 'planned' ? 'Planungsstand beim Träger' : 'Schulprofil beim Träger')}</a>
   <small>Schulprofil geprüft am {germanDate(school.lastVerifiedAt)}</small>
   <small>Terminquelle {school.eventSourceStatus === 'checked' ? 'geprüft' : 'zuletzt aufgerufen'} am {germanDate(school.eventCheckedAt)}</small>
 </div>
