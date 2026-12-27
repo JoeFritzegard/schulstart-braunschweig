@@ -48,7 +48,7 @@
     "eventSource": "https://www.kleineburg.de/informationen-fuer-eltern/",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-12",
+    "eventCheckedAt": "2026-12-27",
     "notes": null,
     "enrollmentUrl": "https://www.kleineburg.de/anmeldung-jg-5/",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
@@ -61,15 +61,15 @@
     "ownership": "public",
     "operation": "open",
     "address": "Heideblick 20, 38110, Braunschweig",
-    "website": "https://www.lessinggymnasium.de/",
+    "website": "https://lessinggymnasium.de/",
     "sourceUrl": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/schulen/schulen/lessinggymnasium.php",
-    "eventSource": "https://www.lessinggymnasium.de/",
+    "eventSource": "https://lessinggymnasium.de/unterricht/klasse-5-10/anmeldung-klasse-5/",
     "lastVerifiedAt": "2026-12-04",
-    "eventSourceStatus": "unavailable",
-    "eventCheckedAt": "2026-12-04",
-    "notes": "Die verlinkte Schulwebsite leitete bei der Prüfung zur IServ-Anmeldung weiter. Das städtische Schulprofil ist öffentlich erreichbar.",
-    "enrollmentUrl": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/anmeldeverfahren-weiterfuehrende-schule.php",
-    "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
+    "eventSourceStatus": "checked",
+    "eventCheckedAt": "2026-12-27",
+    "notes": "Die Schulwebsite ist wieder öffentlich erreichbar. Auf der geprüften Aufnahmeseite ist noch kein Infoabend oder Tag der offenen Tür für 2027 veröffentlicht.",
+    "enrollmentUrl": "https://lessinggymnasium.de/unterricht/klasse-5-10/anmeldung-klasse-5/",
+    "enrollmentInstructions": "Online-Anmeldung ab dem 7. Mai vorbereiten; Unterlagen persönlich am 24. oder 25. Mai abgeben."
   },
   {
     "id": "martino-katharineum",
@@ -84,7 +84,7 @@
     "eventSource": "https://mk-braunschweig.de/termine/",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-12",
+    "eventCheckedAt": "2026-12-27",
     "notes": null,
     "enrollmentUrl": "https://mk-braunschweig.de/anmeldung/anmeldung-klasse-5/",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
@@ -102,7 +102,7 @@
     "eventSource": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/weiterfuehrende-schulen.php",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-12",
+    "eventCheckedAt": "2026-12-27",
     "notes": null,
     "enrollmentUrl": "https://www.neue-oberschule.de/anmeldung/anmeldungen-fuer-den-5-jahrgang/",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
@@ -138,8 +138,8 @@
     "eventSource": "https://www.rhs-bs.de/termine/",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "unavailable",
-    "eventCheckedAt": "2026-12-04",
-    "notes": "Der März-Kalender war bei der Prüfung nicht abrufbar. Ein möglicher Infoabend ist daher offen.",
+    "eventCheckedAt": "2026-12-27",
+    "notes": "Ein möglicher Infoabend im März 2027 bleibt unbestätigt: Die Kalenderübersicht ist erreichbar, die gesonderte März-Ansicht konnte nicht aufgerufen werden.",
     "enrollmentUrl": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/anmeldeverfahren-weiterfuehrende-schule.php",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
   },
@@ -156,7 +156,7 @@
     "eventSource": "https://www.wilhelm-gym.de/unsere-schule/klasse-5/",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-12",
+    "eventCheckedAt": "2026-12-27",
     "notes": null,
     "enrollmentUrl": "https://www.wilhelm-gym.de/unsere-schule/klasse-5/",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
@@ -174,7 +174,7 @@
     "eventSource": "https://gymnasium-braunschweig.cjd.de/de/termine-und-veranstaltungen",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-12",
+    "eventCheckedAt": "2026-12-27",
     "notes": null,
     "enrollmentUrl": "https://gymnasium-braunschweig.cjd.de/de/anmeldung",
     "enrollmentInstructions": "Aufnahmebedingungen direkt bei der Schule erfragen."
@@ -192,7 +192,7 @@
     "eventSource": "https://igsff.de/neu-an-die-schule/",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-12",
+    "eventCheckedAt": "2026-12-27",
     "notes": null,
     "enrollmentUrl": "https://igsff.de/neu-an-die-schule/",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
@@ -210,7 +210,7 @@
     "eventSource": "https://www.igs-bs.de/termine/",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-12",
+    "eventCheckedAt": "2026-12-27",
     "notes": null,
     "enrollmentUrl": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/anmeldeverfahren-weiterfuehrende-schule.php",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
@@ -264,7 +264,7 @@
     "eventSource": "https://bracke.eu/",
     "lastVerifiedAt": "2026-12-04",
     "eventSourceStatus": "checked",
-    "eventCheckedAt": "2026-12-04",
+    "eventCheckedAt": "2026-12-27",
     "notes": null,
     "enrollmentUrl": "https://bracke.eu/sek1-anmeldung-und-formulare/",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
@@ -485,5 +485,23 @@
     "notes": "Die Schule kündigt einen Infoabend im Frühjahr an. Ein konkretes Datum steht noch aus.",
     "enrollmentUrl": "https://realschule-jfk.de/organisatorisches#anmeldung",
     "enrollmentInstructions": "Fristen und erforderliche Unterlagen bei der Schule und der Stadt prüfen."
+  },
+  {
+    "id": "cjd-oberschule",
+    "name": "CJD Oberschule Braunschweig",
+    "type": "other",
+    "classification": "Oberschule",
+    "ownership": "private",
+    "operation": "planned",
+    "address": "Georg-Westermann-Allee 76, 38104 Braunschweig",
+    "website": "https://oberschule-braunschweig.cjd.de/de",
+    "sourceUrl": "https://gymnasium-braunschweig.cjd.de/de",
+    "eventSource": "https://oberschule-braunschweig.cjd.de/de",
+    "lastVerifiedAt": "2026-12-27",
+    "eventSourceStatus": "checked",
+    "eventCheckedAt": "2026-12-27",
+    "notes": "Der CJD Bildungscampus plant den Start der neuen Oberschule zum Schuljahr 2027/28. Vorgesehen sind die Jahrgänge 5 bis 10; die Schule befindet sich im Aufbau.",
+    "enrollmentUrl": "https://oberschule-braunschweig.cjd.de/de",
+    "enrollmentInstructions": "Aufnahmebedingungen und Anmeldezeitraum direkt beim CJD erfragen. Die Anmeldung zum Informationsabend ist keine Schulanmeldung."
   }
 ]

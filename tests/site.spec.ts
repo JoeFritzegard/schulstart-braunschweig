@@ -23,7 +23,8 @@ test('search, category, event filters, and shared URL', async ({ page }) => {
   await page.getByRole('button', { name: 'Filter zurücksetzen' }).click();
   await expect(page.locator('#result-count')).toHaveText(schools.length + ' Schulen');
   await page.getByRole('radio', { name: 'Weitere Schulen' }).check();
-  await expect(page.locator('tbody tr:visible')).toHaveCount(2);
+  await expect(page.locator('tbody tr:visible')).toHaveCount(schools.filter(school => school.type === 'other').length);
+  await expect(page.getByRole('heading', { name: 'CJD Oberschule Braunschweig' })).toBeVisible();
   await page.getByRole('button', { name: 'Filter zurücksetzen' }).click();
   await page.getByRole('checkbox', { name: 'Kommende Veranstaltungen' }).check();
   await expect(page.locator('tbody tr:visible')).toHaveCount(new Set(events.filter(event => event.startDate >= berlinToday()).map(event => event.schoolId)).size);

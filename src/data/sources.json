@@ -51,7 +51,7 @@
   {
     "id": "lessinggymnasium",
     "label": "Lessinggymnasium Wenden",
-    "url": "https://www.lessinggymnasium.de/",
+    "url": "https://lessinggymnasium.de/unterricht/klasse-5-10/anmeldung-klasse-5/",
     "selector": "main, #main, article",
     "linkedPdf": true
   },
@@ -292,5 +292,19 @@
     "url": "https://realschule-jfk.de/organisatorisches",
     "selector": "#anmeldung",
     "linkedPdf": true
+  },
+  {
+    "id": "cjd-oberschule",
+    "label": "CJD Oberschule Braunschweig · Informationsabend und Schulaufbau",
+    "url": "https://oberschule-braunschweig.cjd.de/de",
+    "selector": "main, #main, #content, article",
+    "linkedPdf": true
+  },
+  {
+    "id": "cjd-bildungscampus-planung",
+    "label": "CJD Bildungscampus · geplante Oberschule 2027/28",
+    "url": "https://gymnasium-braunschweig.cjd.de/de",
+    "selector": "main, #main, #content, article",
+    "linkedPdf": false
   }
 ]
