@@ -1,4 +1,13 @@
-# Stand der Datenprüfung am 27. Dezember 2026
+# Stand der Datenprüfung am 2. Januar 2027
+
+## Aktualisierung am 2. Januar 2027
+
+- Alle 17 gespeicherten Veranstaltungsslots und vier Schulanmeldezeiträume wurden erneut anhand offizieller HTML-Quellen geprüft. Daten, Uhrzeiten und Teilnahmebedingungen bleiben unverändert. Es wurden keine neuen oder geänderten Klasse-5-Termine bestätigt. Die Prüfdaten sind aktualisiert; bestehende Kalender-IDs bleiben stabil und die Revisionen steigen.
+- Die [städtische Terminübersicht](https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/weiterfuehrende-schulen.php) bestätigt weiterhin die gespeicherten kommunalen Veranstaltungstermine. Die [Anmeldeseite der Stadt](https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/anmeldeverfahren-weiterfuehrende-schule.php) kündigt allgemeine Fristen für 2027/28 weiterhin erst an. Schulbezogene Fristen werden nicht auf andere Schulen übertragen.
+- Beim Martino-Katharineum hat sich die Darstellung der Veranstaltungsseiten geändert. Die dort verlinkten Google-/Outlook-Kalendereinträge enthalten weiterhin die vollständigen 2027-Daten und Berlin-Zeiten (09.02., 17:00–20:00; 24.04., 10:00–12:00). Zusammen mit der städtischen Übersicht stützen sie die bestehenden Einträge.
+- Die [Ricarda-Huch-Kalenderübersicht](https://www.rhs-bs.de/termine/) zeigt jetzt Januar 2027. Die dort verlinkte Februar-Ansicht `?start=20270201&months=1` lieferte HTTP 403. Ein möglicher März-Infoabend bleibt unbestätigt. Änderungen im Januar betreffen insbesondere Jahrgang 10, Berufsorientierung für Jahrgang 12/13 und schulinterne Veranstaltungen; sie sind keine Aufnahmeveranstaltungen für den neuen 5. Jahrgang.
+- Der vollständige Quellenmonitor meldete 40 erfolgreiche Prüfungen, 17 Fehler und drei Quellen mit prüfenswerten Unterschieden. Die Unterschiede betreffen die RHS-Kalenderdarstellung sowie die zwei MK-Veranstaltungsseiten; sie wurden redaktionell geprüft. Vierzehn Fehler betreffen fehlendes `pdftotext`, die übrigen den städtischen Lessing-Link sowie die zwei Pestalozzistraße-Quellen. PDF-Inhalte wurden in dieser Runde nicht erneut verifiziert. Fehlgeschlagene Abrufe verändern keine bestätigten Termine.
+- Schulprofile und unbekannte Termine wurden nicht pauschal als neu verifiziert markiert. Der Bestand bleibt bei 28 Schulen, 17 Veranstaltungsslots und vier Anmeldezeiträumen.
 
 ## Aktualisierung am 27. Dezember 2026
 
