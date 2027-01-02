@@ -8,7 +8,7 @@
     "endDate": null,
     "status": "confirmed",
     "sourceUrl": "https://mk-braunschweig.de/event/infoabend-fuer-schuelerinnen-und-eltern-der-4-klassen/",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": null,
     "eventType": "info",
     "title": "Informationsabend",
@@ -19,7 +19,7 @@
     "registrationRequired": null,
     "registrationUrl": null,
     "registrationDeadline": null,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "2027-ff-info",
@@ -30,7 +30,7 @@
     "endDate": null,
     "status": "changed",
     "sourceUrl": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/weiterfuehrende-schulen.php",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": "Die Stadt nennt zusätzlich die Endzeit 21:00 Uhr. Die Schulwebsite bestätigt Datum, Beginn und Treffpunkt.",
     "eventType": "info",
     "title": "Informationsabend",
@@ -41,7 +41,7 @@
     "registrationRequired": null,
     "registrationUrl": null,
     "registrationDeadline": null,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "2027-kb-tuer",
@@ -52,7 +52,7 @@
     "endDate": null,
     "status": "confirmed",
     "sourceUrl": "https://www.kleineburg.de/informationen-fuer-eltern/",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": "Die Schule kündigt einen Nachmittag an. Eine genaue Uhrzeit steht dort noch aus.",
     "eventType": "open-day",
     "title": "Tag der offenen Tür",
@@ -63,7 +63,7 @@
     "registrationRequired": null,
     "registrationUrl": null,
     "registrationDeadline": null,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "2027-cjd-schnupper-1",
@@ -74,7 +74,7 @@
     "endDate": null,
     "status": "confirmed",
     "sourceUrl": "https://gymnasium-braunschweig.cjd.de/de/termine-und-veranstaltungen",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": "Einen der drei Zeitabschnitte auswählen.",
     "eventType": "taster",
     "title": "Schnuppernachmittag",
@@ -85,7 +85,7 @@
     "registrationRequired": true,
     "registrationUrl": "https://www.eventbrite.de/e/schnuppernachmittag-2027-im-cjd-braunschweig-tickets-2002022727872",
     "registrationDeadline": null,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "2027-cjd-schnupper-2",
@@ -96,7 +96,7 @@
     "endDate": null,
     "status": "confirmed",
     "sourceUrl": "https://gymnasium-braunschweig.cjd.de/de/termine-und-veranstaltungen",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": "Einen der drei Zeitabschnitte auswählen.",
     "eventType": "taster",
     "title": "Schnuppernachmittag",
@@ -107,7 +107,7 @@
     "registrationRequired": true,
     "registrationUrl": "https://www.eventbrite.de/e/schnuppernachmittag-2027-im-cjd-braunschweig-tickets-2002022727872",
     "registrationDeadline": null,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "2027-cjd-schnupper-3",
@@ -118,7 +118,7 @@
     "endDate": null,
     "status": "confirmed",
     "sourceUrl": "https://gymnasium-braunschweig.cjd.de/de/termine-und-veranstaltungen",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": "Einen der drei Zeitabschnitte auswählen.",
     "eventType": "taster",
     "title": "Schnuppernachmittag",
@@ -129,7 +129,7 @@
     "registrationRequired": true,
     "registrationUrl": "https://www.eventbrite.de/e/schnuppernachmittag-2027-im-cjd-braunschweig-tickets-2002022727872",
     "registrationDeadline": null,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "2027-mk-tuer",
@@ -140,7 +140,7 @@
     "endDate": null,
     "status": "confirmed",
     "sourceUrl": "https://mk-braunschweig.de/event/tag-der-offenen-tuer-3/",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": null,
     "eventType": "open-day",
     "title": "Tag der offenen Tür",
@@ -151,7 +151,7 @@
     "registrationRequired": null,
     "registrationUrl": null,
     "registrationDeadline": null,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "2027-ff-schnupper",
@@ -162,7 +162,7 @@
     "endDate": null,
     "status": "confirmed",
     "sourceUrl": "https://igsff.de/neu-an-die-schule/",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": null,
     "eventType": "taster",
     "title": "Schnuppertag",
@@ -173,7 +173,7 @@
     "registrationRequired": null,
     "registrationUrl": null,
     "registrationDeadline": null,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "2027-wg-tuer-1",
@@ -184,7 +184,7 @@
     "endDate": null,
     "status": "confirmed",
     "sourceUrl": "https://www.wilhelm-gym.de/unsere-schule/klasse-5/",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": "Die Schule bietet zwei inhaltlich gleiche Zeitabschnitte an.",
     "eventType": "open-day",
     "title": "Tag der offenen Tür",
@@ -195,7 +195,7 @@
     "registrationRequired": null,
     "registrationUrl": null,
     "registrationDeadline": null,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "2027-wg-tuer-2",
@@ -206,7 +206,7 @@
     "endDate": null,
     "status": "confirmed",
     "sourceUrl": "https://www.wilhelm-gym.de/unsere-schule/klasse-5/",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": "Die Schule bietet zwei inhaltlich gleiche Zeitabschnitte an.",
     "eventType": "open-day",
     "title": "Tag der offenen Tür",
@@ -217,7 +217,7 @@
     "registrationRequired": null,
     "registrationUrl": null,
     "registrationDeadline": null,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "2027-wg-schnupper",
@@ -228,7 +228,7 @@
     "endDate": null,
     "status": "confirmed",
     "sourceUrl": "https://www.wilhelm-gym.de/unsere-schule/klasse-5/",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": null,
     "eventType": "taster",
     "title": "Schnupperunterricht",
@@ -239,7 +239,7 @@
     "registrationRequired": null,
     "registrationUrl": null,
     "registrationDeadline": null,
-    "revision": 2
+    "revision": 3
   },
   {
     "id": "2027-no-info",
@@ -250,7 +250,7 @@
     "endDate": null,
     "status": "confirmed",
     "sourceUrl": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/weiterfuehrende-schulen.php",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": "Von der Stadt Braunschweig für den Übergang auf die weiterführende Schule 2027 veröffentlicht. Einzelheiten zu Treffpunkt und Teilnahme bitte bei der Schule prüfen.",
     "eventType": "info",
     "title": "Informationsabend für Grundschüler:innen",
@@ -261,7 +261,7 @@
     "registrationRequired": null,
     "registrationUrl": null,
     "registrationDeadline": null,
-    "revision": 1
+    "revision": 2
   },
   {
     "id": "2027-no-fuehrungen",
@@ -272,7 +272,7 @@
     "endDate": null,
     "status": "confirmed",
     "sourceUrl": "https://www.braunschweig.de/leben/schule_bildung/einschulung-und-schulwechsel/weiterfuehrende-schulen.php",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": "Von der Stadt Braunschweig für den Übergang auf die weiterführende Schule 2027 veröffentlicht. Einzelheiten zu Treffpunkt und Teilnahme bitte bei der Schule prüfen.",
     "eventType": "open-day",
     "title": "Schulführungen für Grundschüler:innen",
@@ -283,7 +283,7 @@
     "registrationRequired": null,
     "registrationUrl": null,
     "registrationDeadline": null,
-    "revision": 1
+    "revision": 2
   },
   {
     "id": "2027-heidberg-info",
@@ -294,7 +294,7 @@
     "endDate": null,
     "status": "confirmed",
     "sourceUrl": "https://www.igs-bs.de/termine/",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": "Im Schulkalender 2027 veröffentlicht; der Infoabend richtet sich ausdrücklich an den neuen Jahrgang 5. Einzelheiten zur Teilnahme bitte bei der Schule prüfen.",
     "eventType": "info",
     "title": "Informationsabend für den neuen Jahrgang 5",
@@ -305,7 +305,7 @@
     "registrationRequired": null,
     "registrationUrl": null,
     "registrationDeadline": null,
-    "revision": 1
+    "revision": 2
   },
   {
     "id": "2027-heidberg-tuer",
@@ -316,7 +316,7 @@
     "endDate": null,
     "status": "confirmed",
     "sourceUrl": "https://www.igs-bs.de/termine/",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "notes": "Im Schulkalender 2027 veröffentlicht; der Infoabend richtet sich ausdrücklich an den neuen Jahrgang 5. Einzelheiten zur Teilnahme bitte bei der Schule prüfen.",
     "eventType": "open-day",
     "title": "Tag der offenen Tür",
@@ -327,19 +327,19 @@
     "registrationRequired": null,
     "registrationUrl": null,
     "registrationDeadline": null,
-    "revision": 1
+    "revision": 2
   },
   {
     "schoolYear": "2027/28",
     "targetGrade": 5,
     "endDate": null,
     "status": "confirmed",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "eventType": "info",
     "endTime": null,
     "timezone": "Europe/Berlin",
     "registrationDeadline": null,
-    "revision": 0,
+    "revision": 1,
     "id": "2027-bracke-info",
     "schoolId": "wilhelm-bracke",
     "startDate": "2027-02-18",
@@ -356,12 +356,12 @@
     "targetGrade": 5,
     "endDate": null,
     "status": "confirmed",
-    "lastVerifiedAt": "2026-12-27",
+    "lastVerifiedAt": "2027-01-02",
     "eventType": "info",
     "endTime": null,
     "timezone": "Europe/Berlin",
     "registrationDeadline": null,
-    "revision": 0,
+    "revision": 1,
     "id": "2027-cjd-oberschule-info",
     "schoolId": "cjd-oberschule",
     "startDate": "2027-02-24",

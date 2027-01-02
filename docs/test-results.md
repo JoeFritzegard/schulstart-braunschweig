@@ -1,4 +1,17 @@
-# Verification on 27 December 2026
+# Verification on 2 January 2027
+
+| Check | Result |
+| --- | --- |
+| JSON and release validation | Passed: 28 schools, 17 event slots, 4 enrollment periods |
+| Astro and TypeScript | Passed with zero errors, warnings or hints |
+| Static production build | Passed: 33 HTML pages and 18 ICS files |
+| Existing Playwright suite | 22 tests passed across desktop Chromium and Pixel 7 emulation |
+| Source monitoring | 40 successful checks, 17 failures, 3 changed sources reviewed; 14 failures were unavailable PDF conversion |
+| Editorial review | Existing event dates and enrollment periods unchanged; no newly confirmed grade-5 date; missing times and municipal deadlines preserved as unknown |
+
+This refresh updates verification dates and calendar revisions. Source changes at Martino-Katharineum were formatting changes; its official calendar links and the city overview retain the same 2027 dates and times. The RHS month-navigation URL returned HTTP 403, so the possible March evening remains unconfirmed. Full research scope and limitations are recorded in research.md.
+
+## Earlier verification on 27 December 2026
 
 | Check | Result |
 | --- | --- |
